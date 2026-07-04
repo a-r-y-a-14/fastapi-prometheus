@@ -7,7 +7,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import PlainTextResponse
 from prometheus_client import Counter, generate_latest, CONTENT_TYPE_LATEST
 
-EMAIL = "YOUR_EMAIL_HERE"
+EMAIL = "25f1002209@ds.study.iitm.ac.in"
 
 app = FastAPI()
 start_time = time.time()
